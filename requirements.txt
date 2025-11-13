@@ -1,0 +1,13 @@
+# Core ML library - install this first, it will handle its own dependencies
+pycaret==3.3.1
+
+# Data sources
+yfinance
+
+# Visualization
+seaborn
+
+# Jupyter environment
+jupyter
+ipython
+
